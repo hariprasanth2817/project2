@@ -1,0 +1,43 @@
+.form-section{
+  display: flex;
+  flex-direction: column;
+  gap: 0px 20px;
+}
+.button{
+  padding: 10px;
+  background-color: blue;
+  color:black;
+  border-radius: 50px;
+}
+.Container{
+  width: 50%;
+  margin: auto;
+  border: 1px solid #aaaa;
+  padding:50px 20px red green rgb(134, 134, 212);
+}
+.Expense{
+  border:2px solid red;
+}
+.income{
+  border: 2px solid green;
+}
+.Balance-Container{
+  display: flex;
+  justify-content: space-between;
+  background-color: blanchedalmond;
+  padding: 25px 20px;
+}
+.Expense-Container{
+  background-color: black;
+  color: red;
+  text-align: center;
+  padding: 25px;
+  border-radius: 5px;
+}
+.income-Container{
+  background-color: blue;
+  color: green;
+  text-align: center;
+  padding: 25px;
+  border-radius: 5px;
+}
